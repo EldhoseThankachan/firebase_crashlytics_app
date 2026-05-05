@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "663773333050",
+    "project_id": "aabasoft-f8201",
+    "storage_bucket": "aabasoft-f8201.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663773333050:android:90d8c5bd72d8ef17159703",
+        "android_client_info": {
+          "package_name": "com.example.firebase_crashlytics_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2FU49UVOCBxaj99lT3L06_QsiyumugPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
